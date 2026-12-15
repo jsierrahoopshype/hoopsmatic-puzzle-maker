@@ -5,15 +5,15 @@
    "id": "facts",
    "repo": "jsierrahoopshype/hoopsmatic-deep-cut",
    "path": "data/facts.json",
-   "commit": "0449c471f0babb1bdb87e730807f6254f040b89f",
-   "sha256": "75c498e53e1b7b02066820d54ee9101ff71280bda8de20c61fb844d7e9d382fe"
+   "commit": "d453a9e31487183d0b24661c84007d38c414ca4f",
+   "sha256": "8ae55189e099f1aa3fba738fdc4926fd8c8a9ebf8d08958d51f2d69086fbbdcf"
   },
   {
    "id": "players",
    "repo": "jsierrahoopshype/hoopsmatic-deep-cut",
    "path": "public/players.json",
-   "commit": "0449c471f0babb1bdb87e730807f6254f040b89f",
-   "sha256": "6fdf3c06b8a14b36621cc5757a8a684e0fdc71b3aa294d9d37fd3bf5d57336af"
+   "commit": "d453a9e31487183d0b24661c84007d38c414ca4f",
+   "sha256": "9914f0e8cbfbf0df93997f1947cf188b4d20310faf614a71908a28f57ac53159"
   }
  ]
 }
