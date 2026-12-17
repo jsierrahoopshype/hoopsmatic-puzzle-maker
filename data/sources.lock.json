@@ -1,19 +1,17 @@
 {
- "_about": "Puzzle Maker reads Deep Cut's compiled player facts instead of re-pulling the raw sources: Deep Cut already joins nba-player-data, salary-season-finder, nba-career-map, nba-born-died and the aderoa/nba-boxscores game highs, with era team names from the NBA Crossword's franchises file. Pinned by Deep Cut commit and sha256. node scripts/pull-data.mjs downloads exactly these into .cache/sources/.",
+ "_about": "Puzzle Maker reads Deep Cut's compiled player facts instead of re-pulling the raw sources: Deep Cut already joins nba-player-data, salary-season-finder, nba-career-map, nba-born-died and the aderoa/nba-boxscores game highs, with era team names from the NBA Crossword's franchises file. Since Dec 15, 2026 the Deep Cut repo is private, so the files come from Deep Cut's public site (its weekly refresh publishes a copy trimmed to what Puzzle Maker reads), pinned by sha256. node scripts/pull-data.mjs downloads exactly these into .cache/sources/.",
  "sources": [
   {
    "id": "facts",
-   "repo": "jsierrahoopshype/hoopsmatic-deep-cut",
-   "path": "data/facts.json",
-   "commit": "d453a9e31487183d0b24661c84007d38c414ca4f",
-   "sha256": "8ae55189e099f1aa3fba738fdc4926fd8c8a9ebf8d08958d51f2d69086fbbdcf"
+   "url": "https://jsierrahoopshype.github.io/hoopsmatic-deep-cut/puzzle-maker/facts.json",
+   "sha256": "5d0e6325fe29730723c394e059f9518116bf71214883038d2eade7c39641ad4c",
+   "asOf": "2026-12-15"
   },
   {
    "id": "players",
-   "repo": "jsierrahoopshype/hoopsmatic-deep-cut",
-   "path": "public/players.json",
-   "commit": "d453a9e31487183d0b24661c84007d38c414ca4f",
-   "sha256": "9914f0e8cbfbf0df93997f1947cf188b4d20310faf614a71908a28f57ac53159"
+   "url": "https://jsierrahoopshype.github.io/hoopsmatic-deep-cut/players.json",
+   "sha256": "5fb33403391543e42fbe16cd11fd00ae207f3861ceaa41c979220ae1c94dd576",
+   "asOf": null
   }
  ]
 }

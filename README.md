@@ -5,7 +5,7 @@ Puzzle Maker: an NBA group-finding game where readers build puzzles for each oth
 Step 1 (this commit): the group generator and the fairness check. No page, no server yet.
 
 ```bash
-node scripts/pull-data.mjs          # pinned Deep Cut facts -> .cache/sources/
+node scripts/pull-data.mjs          # pinned Deep Cut facts (from its public site) -> .cache/sources/
 node scripts/samples.mjs 5          # sample puzzles as Markdown
 node --test test/*.test.mjs         # fairness tests
 ```
