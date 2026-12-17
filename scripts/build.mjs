@@ -69,6 +69,8 @@ for (let i = 0; i < total; i++) {
   writeFileSync(`${ROOT}.cache/daily-plain/${date}.json`, JSON.stringify(plain));
   made++;
 }
-console.log(`daily locks: ${made} new (key ${pub.kid})`);
+// No key id in the log: it is only a label for the public key (already in rules/pubkey.json),
+// but a log line that looks like a key invites the wrong question.
+console.log(`daily locks: ${made} new`);
 // A page per Daily and the sitemap state (scripts/pages.mjs).
 console.log('pages:', buildPages());
