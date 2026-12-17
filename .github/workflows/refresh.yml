@@ -8,7 +8,7 @@
 name: Weekly data refresh
 on:
   schedule:
-    - cron: '17 7 * * 1'   # Mondays 07:17 UTC, after Deep Cut's 06:41 refresh, before the 9:00 AM ET reset
+    - cron: '17 7 * * 1'   # Mondays 07:17 UTC, after Deep Cut's 06:41 refresh (it publishes puzzle-maker/facts.json on its public site), before the 9:00 AM ET reset
   workflow_dispatch:
 permissions:
   contents: write
