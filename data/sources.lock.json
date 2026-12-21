@@ -4,13 +4,13 @@
   {
    "id": "facts",
    "url": "https://jsierrahoopshype.github.io/hoopsmatic-deep-cut/puzzle-maker/facts.json",
-   "sha256": "5d0e6325fe29730723c394e059f9518116bf71214883038d2eade7c39641ad4c",
-   "asOf": "2026-12-15"
+   "sha256": "f17a262edcfca1d52522eeb5631cf7967d7f351ef65bee5897275d1852a6d5e3",
+   "asOf": "2026-12-21"
   },
   {
    "id": "players",
    "url": "https://jsierrahoopshype.github.io/hoopsmatic-deep-cut/players.json",
-   "sha256": "5fb33403391543e42fbe16cd11fd00ae207f3861ceaa41c979220ae1c94dd576",
+   "sha256": "fee1af59a8f290ceb1d75c4e086e2ef6ec7d9d9e28e84cb97ceea7081702ea96",
    "asOf": null
   }
  ]
