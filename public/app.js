@@ -236,6 +236,7 @@ function endRun() {
   drawShare();
   if (p.kind === 'd') drawBoard();
   sendBadge();
+  if (p.kind === 'd' && RUN.badge) sendProfile(RUN.badge);
   saveRun();
 }
 
@@ -364,6 +365,18 @@ $('board-form').addEventListener('submit', async (e) => {
   try { await api('board/name', { token: RUN.token, name }); $('board-msg').textContent = 'Saved.'; drawBoard(); }
   catch (x) { $('board-msg').textContent = x.message === 'bad_name' ? 'That name isn’t allowed. Try another.' : 'Couldn’t save the name. Try again.'; }
 });
+
+// ---------- the player's profile ----------
+// The same receipt saves today's result on the player's HoopsMatic profile, if
+// this browser has one (hoopsmatic-accounts, POST /profile/api/result; without
+// one nothing is stored). Sent and forgotten: the game never waits for the
+// reply or shows an error. A receipt sent again changes nothing there.
+function sendProfile(receipt) {
+  if (location.hostname !== 'hoopsmatic.com' || typeof receipt !== 'string') return;
+  try {
+    fetch('/profile/api/result', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ receipt }) }).catch(() => {});
+  } catch (e) { /* the game never depends on it */ }
+}
 
 // ---------- badges (hoopsmatic-badges, game "puzzlemaker") ----------
 function sendBadge() {
